@@ -12,17 +12,33 @@ This repository provides an **unofficial sample implementation** demonstrating h
 | Python      | See mise.toml           |
 | Qwen3-TTS   | see official repository |
 
-## Setup
+## For CPU
 
 ```shell
+# env
 mise trust
 mise install
+
+# setup
+cd ./for-cpu
 ./setup.sh
+
+# start
+./start.sh
 ```
 
-## Startup
+### for MPS
 
 ```shell
+# env
+mise trust
+mise install
+
+# setup
+cd ./for-mps
+./setup.sh
+
+# start
 ./start.sh
 ```
 

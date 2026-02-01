@@ -1,5 +1,5 @@
 #!/bin/sh
-. ./env.sh
+. ../env.sh
 
 cd ${GIT_REPOSITORY_DIR}
 . .venv/bin/activate

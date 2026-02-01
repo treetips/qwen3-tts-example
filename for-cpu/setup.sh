@@ -1,5 +1,5 @@
 #!/bin/sh
-. ./env.sh
+. ../env.sh
 
 git clone ${GIT_REPOSITORY}
 cd ${GIT_REPOSITORY_DIR}
